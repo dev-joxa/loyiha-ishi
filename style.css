@@ -1,0 +1,84 @@
+/* tuzilma: har bo'lim alohida sahifa; lojuvard sarlavha paneli + koshin naqshi, ostida mazmun */
+:root{--bg:#eef2f8;--card:#fff;--ink:#0e1838;--mute:#525d7d;--line:#d3daea;--blue:#1f3fbf;--deep:#10206b;--teal:#0b7a80;--gold:#f0ad1f;--onblue:#fff;--d:"Unbounded",system-ui,sans-serif;--b:"Onest",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#090f24;--card:#121a38;--ink:#e8ecfa;--mute:#9ea9cc;--line:#263261;--blue:#8fa5ff;--deep:#111d57;--teal:#48c6c4;--onblue:#090f24}
+}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#090f24;--card:#121a38;--ink:#e8ecfa;--mute:#9ea9cc;--line:#263261;--blue:#8fa5ff;--deep:#111d57;--teal:#48c6c4;--onblue:#090f24}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--b)}
+h1,h2,h3{font-family:var(--d);line-height:1.2;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--blue)}
+.w{max-width:1100px;margin:auto;padding-inline:20px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}
+}
+
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:4px 14px;padding-block:10px;flex-wrap:wrap}
+.brand{font:700 15px var(--d);text-decoration:none;color:var(--ink);margin-right:auto}
+#menu{display:flex;gap:2px;overflow-x:auto;white-space:nowrap;max-width:100%}
+#menu a{padding:7px 11px;border-radius:30px;text-decoration:none;color:var(--mute);font-size:14px}
+#menu a[aria-current]{background:var(--blue);color:var(--onblue);font-weight:700}
+.btn{font:700 14px var(--b);border:2px solid var(--blue);background:var(--blue);color:var(--onblue);padding:10px 20px;border-radius:40px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:transparent;color:var(--blue)}
+.btn.g{background:var(--gold);border-color:var(--gold);color:#1b1400}
+.band{background-color:var(--deep);color:#fff;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' stroke='%23fff' stroke-opacity='.11' stroke-width='1.5'%3E%3Cpath d='M20 20h40v40H20zM40 12l28 28-28 28-28-28zM0 40h12M68 40h12M40 0v12M40 68v12'/%3E%3C/svg%3E")}
+.band .w{padding-block:52px}
+.band h1{font-size:clamp(30px,5.5vw,54px)}
+.band p{max-width:60ch;margin-top:14px;color:#d5dcff}
+.stripe{height:8px;background:repeating-linear-gradient(90deg,var(--gold) 0 40px,#17a2a6 40px 64px,#3b5bdb 64px 88px)}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.band .btn.o{color:#fff;border-color:#ffffff80}
+pre{margin:0;background:#060b22;border:1px solid #ffffff26;border-radius:14px;padding:22px;font:13px/1.8 var(--m);color:#dbe2ff;overflow-x:auto}
+pre i{font-style:normal;color:#ffc857}
+pre b{font-weight:400;color:#6fe0dc}
+main section{padding-block:34px}
+h2{font-size:23px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.c h3{font-size:16px;margin-bottom:8px}
+.c p,.c li{color:var(--mute);font-size:15px}
+.c ul{margin:10px 0 0;padding-left:18px}
+.num{font:700 30px var(--d);color:var(--blue);display:block;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{font:12px var(--m);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.line{border-left:3px solid var(--blue);padding-left:22px;display:grid;gap:18px}
+.line .c{position:relative}
+.line .c::before{content:"";position:absolute;left:-31px;top:28px;width:13px;height:13px;border-radius:50%;background:var(--gold)}
+.when{font:600 13px var(--m);color:var(--teal)}
+table{width:100%;border-collapse:collapse;min-width:460px}
+td,th{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--m);font-size:13px}
+td{color:var(--mute);font-size:15px}
+td:first-child{color:var(--ink);font-weight:700}
+.scroll{overflow-x:auto;padding:4px}
+.pv{height:140px;border-radius:10px;border:1px solid var(--line);margin-bottom:16px;overflow:hidden;background:var(--bg);display:grid;grid-template-rows:20px 1fr;font-size:0}
+.pv u{background:var(--line);text-decoration:none}
+.pv s{margin:10px;display:grid;gap:7px;grid-template-columns:repeat(3,1fr);grid-template-rows:2fr 1fr 1fr;text-decoration:none}
+.pv s i{background:var(--c);border-radius:5px;opacity:.28}
+.pv s i:first-child{grid-column:1/-1;opacity:.9}
+.pv.side s{grid-template-columns:1fr 3fr}
+.pv.side s i:first-child{grid-column:auto;grid-row:1/-1}
+.pr{display:flex;flex-direction:column;align-items:flex-start}
+.pr .pv{align-self:stretch}
+.pr .btn{margin-top:18px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--mute);margin-top:8px}
+dialog{max-width:560px;width:calc(100% - 32px);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:28px}
+dialog::backdrop{background:#030718b3}
+dialog p{margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1.2fr;gap:20px;align-items:start}
+form.c{display:grid;gap:12px}
+label{font-size:14px;font-weight:500;display:grid;gap:4px}
+input,textarea,select{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:11px;width:100%}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:20px 40px}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}
+.band .w{padding-block:34px}
+}
+#theme{padding:4px 12px}
+dialog>form{margin-top:20px}

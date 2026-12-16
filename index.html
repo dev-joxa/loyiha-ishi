@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bosh sahifa | Omonboyev Jahongir</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="w">
+    <a class="brand" href="index.html">Omonboyev J.</a>
+    <div id="menu">
+      <a href="index.html" aria-current="page">Bosh sahifa</a>
+      <a href="haqimda.html">Haqimda</a>
+      <a href="konikmalar.html">Ko‘nikmalar</a>
+      <a href="tajriba.html">Tajriba</a>
+      <a href="loyihalar.html">Loyihalar</a>
+      <a href="xizmatlar.html">Xizmatlar</a>
+      <a href="talim.html">Ta’lim</a>
+      <a href="aloqa.html">Aloqa</a>
+    </div>
+    <button class="btn o" id="theme">Mavzu</button>
+  </div>
+</nav>
+<main>
+<header class="band"><div class="w hero"><div><h1>Omonboyev Jahongir</h1><p style="font:500 18px var(--d);color:var(--gold)">Front-end web dasturchi</p>
+<p>Dizayn maketini tez, qulay va barcha qurilmalarga mos veb-interfeysga aylantiraman.</p>
+<div class="acts"><a class="btn g" href="loyihalar.html">Loyihalarni ko‘rish</a><a class="btn o" href="aloqa.html">Bog‘lanish</a></div>
+</div>
+
+<pre><b>const</b> dasturchi = {
+  ism: <i>"Jahongir"</i>,
+  familiya: <i>"Omonboyev"</i>,
+  kasb: <i>"Front-end dasturchi"</i>,
+  stek: [<i>"HTML"</i>, <i>"CSS"</i>, <i>"JS"</i>, <i>"React"</i>],
+  ochiqman: <b>true</b>
+};</pre></div>
+</header>
+<div class="stripe"></div>
+<section class="w"><h2>Nima qilaman</h2>
+<div class="grid"><article class="c"><span class="num">01</span><h3>Verstka</h3>
+<p>Maketga mos, moslashuvchan sahifalar.</p>
+</article>
+<article class="c"><span class="num">02</span><h3>Ilovalar</h3>
+<p>React yoki Vue’da interaktiv interfeyslar.</p>
+</article>
+<article class="c"><span class="num">03</span><h3>Tezlashtirish</h3>
+<p>Sekin saytlarni tahlil qilish va yengillashtirish.</p>
+</article>
+</div>
+</section>
+<section class="w"><h2>Tanlangan loyihalar</h2>
+<div class="grid"><article class="c pr"><div class="pv " style="--c:#1f3fbf" aria-hidden="true"><u></u><s><i></i><i></i><i></i><i></i><i></i><i></i><i></i></s></div>
+<span class="when">Namuna · Ilova</span><h3>Onlayn do‘kon</h3>
+<p>Katalog, qidiruv va savatli savdo sayti.</p>
+<div class="chips"><span>React</span><span>Redux</span><span>REST API</span></div>
+<button class="btn o" data-p="0">Batafsil</button>
+</article>
+<article class="c pr"><div class="pv side" style="--c:#0b7a80" aria-hidden="true"><u></u><s><i></i><i></i><i></i><i></i><i></i><i></i><i></i></s></div>
+<span class="when">Namuna · Ilova</span><h3>Boshqaruv paneli</h3>
+<p>Jadval va grafikli admin panel.</p>
+<div class="chips"><span>TypeScript</span><span>React</span></div>
+<button class="btn o" data-p="1">Batafsil</button>
+</article>
+<article class="c pr"><div class="pv " style="--c:#7a3fc0" aria-hidden="true"><u></u><s><i></i><i></i><i></i><i></i><i></i><i></i><i></i></s></div>
+<span class="when">Namuna · Sayt</span><h3>Korporativ sayt</h3>
+<p>Kompaniya uchun ko‘p sahifali sayt.</p>
+<div class="chips"><span>Next.js</span><span>Tailwind CSS</span></div>
+<button class="btn o" data-p="2">Batafsil</button>
+</article>
+</div>
+</section>
+
+</main>
+<div class="w pager"><span></span><a class="btn" href="haqimda.html">Haqimda →</a></div>
+<footer><div class="w">Omonboyev Jahongir, front-end web dasturchi. <span>[ ] bilan belgilangan joylar va namuna loyihalar to‘ldiriladi.</span></div></footer>
+<dialog id="dlg">
+  <div id="dbody"></div>
+  <form method="dialog"><button class="btn o">Yopish</button></form>
+</dialog>
+<script src="main.js"></script>
+<script src="loyihalar.js"></script>
+</body>
+</html>
